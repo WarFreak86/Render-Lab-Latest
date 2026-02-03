@@ -1,0 +1,12 @@
+name = "render-lab"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Add environment variables here
+# STRIPE_PUBLISHABLE_KEY = ""
+
+# Uncomment to add a custom domain
+# routes = [
+#   { pattern = "render-lab.com", custom_domain = true }
+# ]
